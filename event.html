@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ 
+  <title>Campus Fest</title>
+
+  <style>
+    
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fffaf5;
+      color: #292929;
+    }
+
+    header {
+      background-color: #292929;
+      color: white;
+      padding: 15px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h2 {
+      margin: 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+    }
+
+    nav a:hover {
+      color: #434260;
+    }
+
+    .hero {
+      background-color: #6b6867;
+      text-align: center;
+      padding: 90px 20px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin: 10px;
+    }
+
+    .button {
+      display: inline-block;
+      background-color: #ddb8af;
+      color: white;
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+
+    section {
+      padding: 50px 8%;
+      text-align: center;
+    }
+
+    .cards {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #f1e5d8;
+      padding: 25px;
+      border-radius: 8px;
+      width: 220px;
+    }
+
+    footer {
+      background-color: #292929;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+  
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav a {
+        margin: 5px;
+      }
+
+      .cards {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h2>Campus Fest</h2>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#events">Events</a>
+      <a href="#venue">Venue</a>
+      <a href="#guests">Guests</a>
+      <a href="#awards">Awards</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h1>Welcome to Campus Fest!</h1>
+    <p>A day of music, fun, and celebration.</p>
+    <p>20 December 2026 · College Auditorium</p>
+    <a class="button" href="#register">Register</a>
+  </section>
+
+  <section id="events">
+    <h2>Our Events</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Singing</h3>
+        <p>Show your singing talent on stage.</p>
+      </div>
+
+      <div class="card">
+        <h3>Audio &amp; DJ</h3>
+        <p>Bring the music and get everyone dancing.</p>
+      </div>
+
+      <div class="card">
+        <h3>Art &amp; Creativity</h3>
+        <p>Share your ideas and creative work.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="venue">
+    <h2>Venue</h2>
+    <p>Join us at the College Auditorium.</p>
+    <a href="https://maps.google.com/?q=college+auditorium" target="_blank">
+      Find us on Google Maps
+    </a>
+  </section>
+
+  <section id="guests">
+    <h2>Our Guests</h2>
+    <p>Our Head of Department and special guests will join us.</p>
+  </section>
+
+  <section id="awards">
+    <h2>Awards</h2>
+    <p>Celebrate the talent and teamwork of our participants.</p>
+  </section>
+
+  <section id="register">
+    <h2>Want to participate?</h2>
+    <p>Contact your class representative to register.</p>
+  </section>
+
+</body>
+</html>
